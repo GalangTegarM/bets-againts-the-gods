@@ -1,0 +1,284 @@
+[gd_scene load_steps=21 format=3 uid="uid://cad1rh2i1q43"]
+
+[ext_resource type="Script" uid="uid://cq4uajtphkawg" path="res://battle_street.gd" id="1_he84m"]
+[ext_resource type="Texture2D" uid="uid://c5rk355u4lowl" path="res://Art/Background/battle_alleyway.png" id="2_52jm5"]
+[ext_resource type="Script" uid="uid://cxenrkikovum" path="res://script/menu.gd" id="3_he84m"]
+[ext_resource type="PackedScene" uid="uid://b1ocqpnb8v7m1" path="res://boss_arachne.tscn" id="4_f802l"]
+[ext_resource type="Texture2D" uid="uid://dcew32hvepwcc" path="res://Art/enemy/battle/combat.png" id="5_538xh"]
+[ext_resource type="Script" uid="uid://c01wn1tlccvab" path="res://zombie.gd" id="6_52jm5"]
+[ext_resource type="PackedScene" uid="uid://cjfrw15ht38yk" path="res://battle_player.tscn" id="6_264dr"]
+[ext_resource type="PackedScene" uid="uid://bbf2ee1tv6gk7" path="res://Scene/window_default.tscn" id="7_3lcgx"]
+[ext_resource type="PackedScene" uid="uid://cy1m8kg2ailq4" path="res://Scene/battle_player_bar.tscn" id="8_bkh7j"]
+[ext_resource type="Script" uid="uid://sg63l6wgerc0" path="res://battle_player_street.gd" id="8_he84m"]
+[ext_resource type="PackedScene" uid="uid://dfl18burojod" path="res://menu_cursor.tscn" id="9_a5dbj"]
+[ext_resource type="Script" uid="uid://bkd001to8ivyv" path="res://player_dice.gd" id="10_v1u1x"]
+[ext_resource type="Texture2D" uid="uid://bodk55rd3k7se" path="res://Art/dice/dadu 1.png" id="11_f2doc"]
+[ext_resource type="Texture2D" uid="uid://b0c580i7w7u6c" path="res://Art/dice/dadu 2.png" id="12_5edfv"]
+[ext_resource type="Texture2D" uid="uid://d3wjb0s0rargi" path="res://Art/dice/dadu 3.png" id="13_7msat"]
+[ext_resource type="Texture2D" uid="uid://dcvi23ufhfbl3" path="res://Art/dice/dadu 4.png" id="14_78yjn"]
+[ext_resource type="Texture2D" uid="uid://c6ijfkgv1a4aq" path="res://Art/dice/dadu 5.png" id="15_grf77"]
+[ext_resource type="Texture2D" uid="uid://btl00fknufsw6" path="res://Art/dice/dadu 6.png" id="16_v8vfi"]
+[ext_resource type="Script" uid="uid://b454rslyif0ja" path="res://enemy_dice.gd" id="17_24aim"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pihy1"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(1, 1, 1, 1)
+
+[node name="Battle_street" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_he84m")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -276.0
+offset_top = -232.0
+offset_right = 1004.0
+offset_bottom = 488.0
+texture = ExtResource("2_52jm5")
+
+[node name="Enemies" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_he84m")
+metadata/_edit_lock_ = true
+
+[node name="Zombie" parent="Enemies" instance=ExtResource("4_f802l")]
+layout_mode = 0
+offset_left = 301.0
+offset_top = 16.0
+offset_right = 801.0
+offset_bottom = 628.0
+scale = Vector2(0.5280017, 0.5280017)
+texture_normal = ExtResource("5_538xh")
+script = ExtResource("6_52jm5")
+
+[node name="Players" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_he84m")
+metadata/_edit_lock_ = true
+
+[node name="BattlePlayer" parent="Players" instance=ExtResource("6_264dr")]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 247.0
+offset_right = 170.0
+offset_bottom = 437.0
+script = ExtResource("8_he84m")
+
+[node name="GUIMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_lock_ = true
+
+[node name="Bottom" type="HBoxContainer" parent="GUIMargin"]
+custom_minimum_size = Vector2(500, 110)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="Enemies" parent="GUIMargin/Bottom" instance=ExtResource("7_3lcgx")]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="GUIMargin/Bottom/Enemies"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUIMargin/Bottom/Enemies/MarginContainer"]
+layout_mode = 2
+
+[node name="Players" parent="GUIMargin/Bottom" instance=ExtResource("7_3lcgx")]
+layout_mode = 2
+size_flags_stretch_ratio = 2.0
+
+[node name="MarginContainer" type="MarginContainer" parent="GUIMargin/Bottom/Players"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GUIMargin/Bottom/Players/MarginContainer"]
+layout_mode = 2
+
+[node name="BattlePlayerBar" parent="GUIMargin/Bottom/Players/MarginContainer/VBoxContainer" instance=ExtResource("8_bkh7j")]
+layout_mode = 2
+
+[node name="Options" parent="." instance=ExtResource("7_3lcgx")]
+custom_minimum_size = Vector2(100, 110)
+layout_mode = 0
+offset_left = 132.0
+offset_top = 366.0
+offset_right = 238.0
+offset_bottom = 476.0
+size_flags_horizontal = 0
+size_flags_vertical = 8
+
+[node name="Options" type="VBoxContainer" parent="Options"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = 1.0
+offset_right = -2.0
+offset_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = -10
+alignment = 1
+script = ExtResource("3_he84m")
+
+[node name="Attack" type="Button" parent="Options/Options"]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Attack"
+
+[node name="Skill" type="Button" parent="Options/Options"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Skill"
+
+[node name="Guard" type="Button" parent="Options/Options"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Guard"
+
+[node name="Item" type="Button" parent="Options/Options"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Item"
+
+[node name="Run" type="Button" parent="Options/Options"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Run
+"
+
+[node name="MenuCursor" parent="Options" instance=ExtResource("9_a5dbj")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 6.0
+offset_top = 11.0
+offset_right = 16.0
+offset_bottom = 19.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="PlayerDice" type="Node2D" parent="."]
+visible = false
+script = ExtResource("10_v1u1x")
+
+[node name="Dadu1" type="Sprite2D" parent="PlayerDice"]
+position = Vector2(321.00003, 242)
+scale = Vector2(0.9166667, 1)
+texture = ExtResource("11_f2doc")
+hframes = 6
+
+[node name="Dadu2" type="Sprite2D" parent="PlayerDice"]
+position = Vector2(321, 243)
+texture = ExtResource("12_5edfv")
+hframes = 6
+
+[node name="Dadu3" type="Sprite2D" parent="PlayerDice"]
+position = Vector2(321, 242)
+texture = ExtResource("13_7msat")
+hframes = 6
+
+[node name="Dadu4" type="Sprite2D" parent="PlayerDice"]
+position = Vector2(324, 240)
+texture = ExtResource("14_78yjn")
+hframes = 6
+
+[node name="Dadu5" type="Sprite2D" parent="PlayerDice"]
+position = Vector2(322, 241)
+texture = ExtResource("15_grf77")
+hframes = 6
+
+[node name="Dadu6" type="Sprite2D" parent="PlayerDice"]
+position = Vector2(324, 240)
+texture = ExtResource("16_v8vfi")
+hframes = 6
+
+[node name="EnemyDice" type="Node2D" parent="."]
+visible = false
+script = ExtResource("17_24aim")
+
+[node name="Dadu1" type="Sprite2D" parent="EnemyDice"]
+position = Vector2(322, 241)
+texture = ExtResource("11_f2doc")
+hframes = 6
+region_enabled = true
+region_rect = Rect2(0, 0, 361, 48)
+
+[node name="Dadu2" type="Sprite2D" parent="EnemyDice"]
+position = Vector2(319, 240)
+texture = ExtResource("12_5edfv")
+hframes = 6
+
+[node name="Dadu3" type="Sprite2D" parent="EnemyDice"]
+position = Vector2(322, 240)
+texture = ExtResource("13_7msat")
+hframes = 6
+
+[node name="Dadu4" type="Sprite2D" parent="EnemyDice"]
+position = Vector2(322, 239)
+texture = ExtResource("14_78yjn")
+hframes = 6
+
+[node name="Dadu5" type="Sprite2D" parent="EnemyDice"]
+position = Vector2(322, 240)
+texture = ExtResource("15_grf77")
+hframes = 6
+
+[node name="Dadu6" type="Sprite2D" parent="EnemyDice"]
+position = Vector2(324, 238)
+texture = ExtResource("16_v8vfi")
+hframes = 6
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 183.0
+offset_top = 292.0
+offset_right = 560.0
+offset_bottom = 364.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pihy1")
+
+[node name="battle_log" type="RichTextLabel" parent="PanelContainer"]
+layout_mode = 2
+bbcode_enabled = true
+
+[connection signal="health_changed" from="Players/BattlePlayer" to="GUIMargin/Bottom/Players" method="_on_battle_player_health_changed"]
+
+[editable path="GUIMargin/Bottom/Players/MarginContainer/VBoxContainer/BattlePlayerBar"]

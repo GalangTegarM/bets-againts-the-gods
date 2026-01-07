@@ -1,0 +1,15 @@
+TextureButton
+TextureRect
+AnimatedSprite2D
+Button
+Label
+Panel
+CanvasLayer
+CollisionShape2D
+Area2D
+Node2D
+PointLight2D
+ColorRect
+WorldEnvironment
+CanvasModulate
+ConfirmationDialog

@@ -1,0 +1,91 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1767771755
+battle.tscn::PackedScene::7091594169201182615::1767532853::0::1::::<><><>0<>0<><>::uid://dx3q4affw8sgv::::res://script/battle.gd<>uid://cjfrw15ht38yk::::res://battle_player.tscn<>uid://bbf2ee1tv6gk7::::res://Scene/window_default.tscn<>uid://coae6e31tcbgb::::res://Art/Background/battle_ballroom.png<>uid://cxenrkikovum::::res://script/menu.gd<>uid://cy1m8kg2ailq4::::res://Scene/battle_player_bar.tscn<>uid://dfl18burojod::::res://menu_cursor.tscn<>uid://b1ocqpnb8v7m1::::res://boss_arachne.tscn<>uid://bkd001to8ivyv::::res://player_dice.gd<>uid://bodk55rd3k7se::::res://Art/dice/dadu 1.png<>uid://b0c580i7w7u6c::::res://Art/dice/dadu 2.png<>uid://d3wjb0s0rargi::::res://Art/dice/dadu 3.png<>uid://dcvi23ufhfbl3::::res://Art/dice/dadu 4.png<>uid://c6ijfkgv1a4aq::::res://Art/dice/dadu 5.png<>uid://btl00fknufsw6::::res://Art/dice/dadu 6.png<>uid://b454rslyif0ja::::res://enemy_dice.gd
+battle_enemy.tscn::PackedScene::896910118075251904::1766990424::0::1::::<><><>0<>0<><>::uid://kqg7o3a54a1b::::res://Art/bloodyboss1.png<>uid://bvjoj7y4rx0hh::::res://Scene/atb_health_bar.tscn<>uid://t1klfd2ml5nu::::res://script/battle_enemy.gd
+battle_player.gd::GDScript::8072726574841221938::1767511242::0::1::::<>TextureButton<><>0<>0<><>::
+battle_player.tscn::PackedScene::5415935737537544110::1767511414::0::1::::<><><>0<>0<><>::uid://ce1iye331f24t::::res://Art/tom_combat.png<>uid://dnaqvldlpdmgo::::res://battle_player.gd<>uid://b1pa35btcqj0r::::res://Art/player_movement/combat.png
+battle_player_street.gd::GDScript::1277718307667601825::1767532948::0::1::::<>TextureButton<><>0<>0<><>::
+battle_street.gd::GDScript::5956944663070497746::1767536967::0::1::::<>Control<><>0<>0<><>::
+battle_street.tscn::PackedScene::140607173844963366::1767536967::0::1::::<><><>0<>0<><>::uid://cq4uajtphkawg::::res://battle_street.gd<>uid://c5rk355u4lowl::::res://Art/Background/battle_alleyway.png<>uid://cxenrkikovum::::res://script/menu.gd<>uid://b1ocqpnb8v7m1::::res://boss_arachne.tscn<>uid://dcew32hvepwcc::::res://Art/enemy/battle/combat.png<>uid://c01wn1tlccvab::::res://zombie.gd<>uid://cjfrw15ht38yk::::res://battle_player.tscn<>uid://bbf2ee1tv6gk7::::res://Scene/window_default.tscn<>uid://cy1m8kg2ailq4::::res://Scene/battle_player_bar.tscn<>uid://sg63l6wgerc0::::res://battle_player_street.gd<>uid://dfl18burojod::::res://menu_cursor.tscn<>uid://bkd001to8ivyv::::res://player_dice.gd<>uid://bodk55rd3k7se::::res://Art/dice/dadu 1.png<>uid://b0c580i7w7u6c::::res://Art/dice/dadu 2.png<>uid://d3wjb0s0rargi::::res://Art/dice/dadu 3.png<>uid://dcvi23ufhfbl3::::res://Art/dice/dadu 4.png<>uid://c6ijfkgv1a4aq::::res://Art/dice/dadu 5.png<>uid://btl00fknufsw6::::res://Art/dice/dadu 6.png<>uid://b454rslyif0ja::::res://enemy_dice.gd
+boss_arachne.gd::GDScript::5280614973850428407::1767527646::0::1::::<>TextureButton<><>0<>0<><>::
+boss_arachne.tscn::PackedScene::4240382721549898058::1767504188::0::1::::<><><>0<>0<><>::uid://m1p8jjcn8qx1::::res://battle_enemy.tscn<>uid://dogw60a3318l3::::res://Art/arachne.png<>uid://chh77sok8cbel::::res://boss_arachne.gd
+default_font.tres::FontVariation::3585038584612989649::1766990424::0::1::::<><><>0<>0<><>::
+default_theme.tres::Theme::7731580499667845591::1767530382::0::1::::<><><>0<>0<><>::uid://c26y3v5ha6u1f::::res://Art/Eczar-Regular.ttf
+enemy_dice.gd::GDScript::4485620596618961918::1767504184::0::1::::<>Node2D<><>0<>0<><>::
+icon.svg::CompressedTexture2D::4652412594284385798::1766990424::1766990424::1::::<><><>0<>0<>04703bf739a8ad2177b7fc09b61b3a84<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+menu_cursor.tscn::PackedScene::221604472993700931::1766990424::0::1::::<><><>0<>0<><>::uid://btnwkawq0spgb::::res://Art/cursor.png<>uid://dbhdrwwc58vdx::::res://script/menu_cursor.gd
+player_dice.gd::GDScript::3096066218641310441::1767504184::0::1::::<>Node2D<><>0<>0<><>::
+zombie.gd::GDScript::6582596664565144613::1767532985::0::1::::<>TextureButton<><>0<>0<><>::
+Zombie.tscn::PackedScene::6210758639659653651::1767527696::0::1::::<><><>0<>0<><>::uid://m1p8jjcn8qx1::::res://battle_enemy.tscn<>uid://dcew32hvepwcc::::res://Art/enemy/battle/combat.png<>uid://c01wn1tlccvab::::res://zombie.gd
+::res://Art/::1767512648
+arachne.png::CompressedTexture2D::8155684576382452518::1767504184::1767504188::1::::<><><>0<>0<>89d8ccf93e8562c28e2322e862ef3460<>res://.godot/imported/arachne.png-5b50ebee5c54bf3843b53e542ddd14f2.ctex::
+bloodyboss1.png::CompressedTexture2D::735340706429492157::1766990424::1766990424::1::::<><><>0<>0<>2f4e9e53f1717efb945dc9e26a1f272a<>res://.godot/imported/bloodyboss1.png-02f127f39efdbb494c00e920f2079b9d.ctex::
+cursor.png::CompressedTexture2D::3748199290145201961::1766990424::1766990424::1::::<><><>0<>0<>19587b511e8e22f0cc9e243445ec4cd7<>res://.godot/imported/cursor.png-81f68b58304ce0a1735e341c2cdfe701.ctex::
+Eczar-Regular.ttf::FontFile::6733444215698437665::1766990424::1766990424::1::::<><><>0<>0<>4c77906b060ebbc5cc91773087145c68<>res://.godot/imported/Eczar-Regular.ttf-eadbc602729107440afeae8a7f728cc2.fontdata::
+Minecraftia-Regular.ttf::FontFile::7269075260158084184::1766990424::1766990424::1::::<><><>0<>0<>97f9462b9d814a60036ef5a71461811c<>res://.godot/imported/Minecraftia-Regular.ttf-5daa6ba75c01bb0f57793a5aff417f41.fontdata::
+ninepatch_default_blackt.png::CompressedTexture2D::3083557805295897155::1766990424::1766990424::1::::<><><>0<>0<>2f1e9f5a587af2583a6d743e6b5f856c<>res://.godot/imported/ninepatch_default_blackt.png-d3dc445fe6297d810e779b2fb612f43f.ctex::
+tom_combat.png::CompressedTexture2D::5107799413194824609::1766990424::1766990424::1::::<><><>0<>0<>55c8957175ae235d10bda1538cbb812c<>res://.godot/imported/tom_combat.png-cc35c3211ed779b97f0ea5aac7bbfc84.ctex::
+::res://Art/Background/::1767526599
+battle_alleyway.png::CompressedTexture2D::6914259893495739863::1767526598::1767526599::1::::<><><>0<>0<>2ea0590707f65e5683bc0487ef3e5dbb<>res://.godot/imported/battle_alleyway.png-dc24750b0531309b045203b9a080e10e.ctex::
+battle_ballroom.png::CompressedTexture2D::5755783660455488721::1767512654::1767512654::1::::<><><>0<>0<>a8c943958a99ac9be52dc70100d1e7c9<>res://.godot/imported/battle_ballroom.png-33315aec04cf72a47c683cbe386fb60f.ctex::
+::res://Art/dice/::1767504188
+dadu 1.png::CompressedTexture2D::3375919973768879000::1767504184::1767504188::1::::<><><>0<>0<>e06cee89ac4d89420c1da910b1a19f2f<>res://.godot/imported/dadu 1.png-6733979f294719b055cdbc3bfe3f6e93.ctex::
+dadu 2.png::CompressedTexture2D::4147152298060689488::1767504184::1767504188::1::::<><><>0<>0<>da1c255b5f4565ff0ecd18c76e8fc835<>res://.godot/imported/dadu 2.png-a130cd11209d74db0ae0f6d7be62dd7d.ctex::
+dadu 3.png::CompressedTexture2D::9170515564311184328::1767504184::1767504188::1::::<><><>0<>0<>d4b55c2a2694709ac9aa210d074f713b<>res://.godot/imported/dadu 3.png-4174201c8826db39d06fddc6607dec4a.ctex::
+dadu 4.png::CompressedTexture2D::7343527125354809038::1767504184::1767504188::1::::<><><>0<>0<>3d507a38873e1f2140cb4288f4b0e1e9<>res://.godot/imported/dadu 4.png-2ce6ffb82eda4f7deb871fc5d292ca2e.ctex::
+dadu 5.png::CompressedTexture2D::6965766459593356996::1767504184::1767504188::1::::<><><>0<>0<>4cfb9892e1b983113cc12c5378d508dd<>res://.godot/imported/dadu 5.png-7cfb6a9cd99c3191eae050b137f97c4d.ctex::
+dadu 6.png::CompressedTexture2D::3744279716459558107::1767504184::1767504188::1::::<><><>0<>0<>54c1344e3645fe89394eaa0b11d2ca8a<>res://.godot/imported/dadu 6.png-8492f82281be58e5a5c75507b1beec96.ctex::
+::res://Art/enemy/::1767526614
+::res://Art/enemy/battle/::1767526620
+combat.png::CompressedTexture2D::7309284455345995446::1767526620::1767526620::1::::<><><>0<>0<>68cdb11467c6ffec817ef8f12827bac4<>res://.godot/imported/combat.png-c4c5c22a0bb05cc4267fb5d38f153892.ctex::
+::res://Art/enemy/movement-20251223T053101Z-1-001/::1766990434
+::res://Art/enemy/movement-20251223T053101Z-1-001/movement/::1766990434
+belakang1.png::CompressedTexture2D::8358586047617174467::1766990434::1766990434::1::::<><><>0<>0<>ec5fa43e3894498302b5ce3ef1a19d5e<>res://.godot/imported/belakang1.png-977336286d3b5305ab525f26425f331d.ctex::
+belakang2.png::CompressedTexture2D::7498940285100511179::1766990434::1766990434::1::::<><><>0<>0<>51204c8717ec82b9fee172cb9c332702<>res://.godot/imported/belakang2.png-9e95b37565210dffcfb00f8fd233001c.ctex::
+belakang.png::CompressedTexture2D::3330031057061736851::1766990434::1766990434::1::::<><><>0<>0<>c21101ddb44d727946233afe26380258<>res://.godot/imported/belakang.png-12156a1e79b7ca04ec4b51d9f6a42a93.ctex::
+depan1.png::CompressedTexture2D::19968458349492795::1766990434::1766990434::1::::<><><>0<>0<>8d6b7ecb13f5df1fbb6a932661caaae0<>res://.godot/imported/depan1.png-fd83e66bc7d9c6346f48e63dfd50eace.ctex::
+depan2.png::CompressedTexture2D::8193942169647387722::1766990434::1766990434::1::::<><><>0<>0<>67b073aeb77139ab945856f21e08c73e<>res://.godot/imported/depan2.png-e6838a2af665e004eff65c154024fe81.ctex::
+depan.png::CompressedTexture2D::1492035342988920334::1766990434::1766990434::1::::<><><>0<>0<>bfba3c46ea3f5ccbb84a0da7342cff99<>res://.godot/imported/depan.png-e06fedbcf941754e8a481f24eaa846f3.ctex::
+kanan2.png::CompressedTexture2D::3020814766589724174::1766990434::1766990434::1::::<><><>0<>0<>849d63f4fe9e582841fbc18497a10d00<>res://.godot/imported/kanan2.png-9b225b5188df0dfaee3320e9016706c9.ctex::
+kanan.png::CompressedTexture2D::2094309241774581656::1766990434::1766990434::1::::<><><>0<>0<>ef245308c53a2e253f433bce97179441<>res://.godot/imported/kanan.png-1def05414db20fed0a5ea0f6bf28d0b7.ctex::
+kiri2.png::CompressedTexture2D::7197611863471860303::1766990434::1766990434::1::::<><><>0<>0<>565f8c9243b8e0e65a8053e248026097<>res://.godot/imported/kiri2.png-c7f59e8e4a774fc100f6424bcc8b9292.ctex::
+kiri.png::CompressedTexture2D::6389853078947128832::1766990434::1766990434::1::::<><><>0<>0<>4cfd45edeceefb9e1d9f8144bfa3391a<>res://.godot/imported/kiri.png-02c9170ca1278002186200a8fd308e5d.ctex::
+::res://Art/player_movement/::1767508612
+combat.png::CompressedTexture2D::4242347864934071367::1767508610::1767508612::1::::<><><>0<>0<>8fe2073efaee5dec14121c878cb227da<>res://.godot/imported/combat.png-0e79a7e957a97c52481284386316e031.ctex::
+movement.png::CompressedTexture2D::2051672568793046206::1766990424::1766990424::1::::<><><>0<>0<>41889821c769845d20204ce48413d85e<>res://.godot/imported/movement.png-317988b7509d7d869c75a856d8d10c0c.ctex::
+player_movementt.png::CompressedTexture2D::5180846887675012855::1766992328::1766992328::1::::<><><>0<>0<>54614edeb9f3afeee8cd38162711d6cb<>res://.godot/imported/player_movementt.png-637ceb8d9c4e2f3ac0e48cd562b9c8bb.ctex::
+::res://Art/world_tileset/::1766991798
+alley_tileset.png::CompressedTexture2D::147444173751607454::1766990424::1766990424::1::::<><><>0<>0<>e15abe470259e8defc7955f43f5adb57<>res://.godot/imported/alley_tileset.png-d6e07bc8126a1edacf2e284ab61a3449.ctex::
+alley_wallaseprite.png::CompressedTexture2D::6809126809755199509::1766990424::1766990424::1::::<><><>0<>0<>9e15a21c9227ba194af8a493b5e4a295<>res://.godot/imported/alley_wallaseprite.png-6d6a2230aef5b26baf4a8d3a389041d2.ctex::
+corpse.png::CompressedTexture2D::8605365781218755827::1766991798::1766991798::1::::<><><>0<>0<>df74ae7851c11b8476b124f8253a3dc1<>res://.godot/imported/corpse.png-35ed4b9a1146ae040044a342ae481b3e.ctex::
+misc_scenery.png::CompressedTexture2D::5987212672508612275::1766991776::1766991776::1::::<><><>0<>0<>3f0078221ab8275857fa3aa5625b7a11<>res://.godot/imported/misc_scenery.png-f8a0753ccbd96c78da917eb1feacd1fc.ctex::
+::res://globals/::1767536408
+GameState.gd::GDScript::5283588720397150177::1767536408::0::1::::<>Node<><>0<>0<><>::
+::res://Scene/::1767532003
+atb_health_bar.gd::GDScript::1181910997120418751::1766990424::0::1::::ATBHealthBar<>ProgressBar<><>0<>0<><>::
+atb_health_bar.tscn::PackedScene::3879833629085982401::1767504184::0::1::::<><><>0<>0<><>::uid://q3r5wclayepr::::res://Scene/atb_health_bar.gd
+battle_player_bar.tscn::PackedScene::6511835507146004745::1767532003::0::1::::<><><>0<>0<><>::uid://bvjoj7y4rx0hh::::res://Scene/atb_health_bar.tscn
+window_default.tscn::PackedScene::2468578169232623668::1766990424::0::1::::<><><>0<>0<><>::uid://bj6x0m8885fcl::::res://Art/ninepatch_default_blackt.png<>uid://w4p628pfajho::::res://script/window_default.gd
+::res://Scene/world/::1766990424
+::res://Scene/world/alley/::1767536975
+alley_world.tscn::PackedScene::4488176444503883973::1767536975::0::1::::<><><>0<>0<><>::uid://cdonb5y15k4m::::res://Art/world_tileset/alley_tileset.png<>uid://cf7l1714ukyua::::res://script/player_movement/player_movement_logic.gd<>uid://c4anlah6d0rbx::::res://Art/world_tileset/alley_wallaseprite.png<>uid://duurd8o0d4mal::::res://Art/world_tileset/corpse.png<>uid://4kvrk11hlx33::::res://script/enemy.gd<>uid://cf2v150upbdyd::::res://Art/player_movement/player_movementt.png<>uid://jw43q4h5nd8::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/depan1.png<>uid://do0hbbehpfibq::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/depan2.png<>uid://vi0usl64cscc::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/depan.png<>uid://dastu64xh7jtv::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/kiri2.png<>uid://cxbj7gk1rceia::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/kiri.png<>uid://bjbkm32m2xnbq::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/kanan2.png<>uid://43q75d8012si::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/kanan.png<>uid://drc7xq2btsgal::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/belakang1.png<>uid://de3splhwfhoed::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/belakang2.png<>uid://bnpdeiqpsdu2v::::res://Art/enemy/movement-20251223T053101Z-1-001/movement/belakang.png<>uid://bc6bneyxpcvka::::res://Scene/world/alley/loot_container.gd<>uid://bgjvxcjwvswnu::::res://Scene/world/alley/inventory_panel.gd<>uid://db8xcsfsmphbh::::res://Scene/world/alley/loot_message.gd<>uid://b7sf24ukfrup::::res://Scene/world/alley/shader/weatherLayerShader.gdshader<>uid://bt2stntxixkj6::::res://Scene/world/alley/shader/postProcessLayerShader.gdshader<>uid://blglkb1bqnvsq::::res://Scene/world/alley/streetlights.gd<>uid://csu1gp1j13rvo::::res://Scene/world/alley/boss_trigger.gd<>uid://btnwkawq0spgb::::res://Art/cursor.png
+boss_trigger.gd::GDScript::6079118292987289404::1767516264::0::1::::<>Area2D<><>0<>0<><>::
+inventory_panel.gd::GDScript::2827449395394057478::1766990434::0::1::::<>Panel<><>0<>0<><>::
+LootContainer.gd::GDScript::3580688842986721248::1766990434::0::1::::<>Area2D<><>0<>0<><>::
+loot_container.gd::GDScript::2590878261892418568::1767515914::0::1::::<>Area2D<><>0<>0<><>::
+loot_message.gd::GDScript::7298976377001542653::1766990434::0::1::::<>Label<><>0<>0<><>::
+streetlights.gd::GDScript::3171570067850913616::1766995944::0::1::::<>Node2D<><>0<>0<><>::
+::res://Scene/world/alley/shader/::1767530382
+postProcessLayerShader.gdshader::Shader::3776874461340776785::1767530382::0::1::::<><><>0<>0<><>::
+weatherLayerShader.gdshader::Shader::137352230459336707::1767530382::0::1::::<><><>0<>0<><>::
+::res://script/::1767536869
+battle.gd::GDScript::8832431299757143793::1767532428::0::1::::<>Control<><>0<>0<><>::
+battle_enemy.gd::GDScript::1387888932883211902::1767504184::0::1::::<>TextureButton<><>0<>0<><>::
+debug.gd::GDScript::8601170482075740545::1766990424::0::1::::<>CharacterBody2D<><>0<>0<><>::
+enemy.gd::GDScript::2057426224977567416::1767536869::0::1::::<>CharacterBody2D<><>0<>0<><>::
+menu.gd::GDScript::188125367633687704::1767534173::0::1::::Menu<>Control<><>0<>0<><>::
+menu_cursor.gd::GDScript::7244115238102119289::1767504184::0::1::::<>TextureRect<><>0<>0<><>::
+window_default.gd::GDScript::1604989099204218000::1767504184::0::1::::WindowDefault<>NinePatchRect<><>0<>0<><>::
+::res://script/player_movement/::1767536976
+movement_state.gd::GDScript::4596642709123150726::1766990424::0::1::::<>Node<><>0<>0<><>::
+player_movement_logic.gd::GDScript::5190561713525130168::1767536976::0::1::::<>CharacterBody2D<><>0<>0<><>::
